@@ -1,0 +1,8 @@
+# Cabeceras de Cloudflare.
+# DEMO: mientras la web lleve fotos de ambiente y datos sin confirmar, que no la
+# indexe ningún buscador. QUITAR la línea X-Robots-Tag antes del lanzamiento real.
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
